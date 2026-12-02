@@ -1,3 +1,9 @@
 venv/
 __pycache__/
 .env
+
+venv.nosync/
+.DS_Store
+
+# Private interview notes
+INTERVIEW_PREP.md
